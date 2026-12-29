@@ -1,8 +1,8 @@
-BLUEPRINT
+# BLUEPRINT
 
-Standalone Rapid Prototype Development Framework
+Rapid Prototype Development Framework
 
-One idea. One command. One structured blueprint.
+One command for a structured blueprint ready to hand to a developer.
 
 Author: Luke Nallen
 
